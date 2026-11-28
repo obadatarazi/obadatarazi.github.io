@@ -1,0 +1,691 @@
+# Obada Altarazi
+
+> Obada Altarazi is a software engineer from Damascus, Syria, and the founder of CupCoding. Obada builds web platforms, runs and secures their servers, and is aiming for a Master's in Computer Science focused on artificial intelligence and cybersecurity.
+
+Also written: Obada Al Tarazi, Obada Tarazi, عبادة الطرزي.
+Location: Damascus, Syria.
+
+## Education
+
+Bachelor of Computer and Automation Engineering, Damascus University (Faculty of Mechanical and Electrical Engineering), 2018 to 2025.
+
+- Final project: FireGuard, a fire-monitoring backend built with Symfony and MySQL, graded 91/100
+- Coursework: Probability and statistics (100/100), Discrete mathematics (92/100), Operations research (91/100), Artificial intelligence, Neural networks
+- Training: Python, Coursera (2021), WordPress website development, Laravel, Focal-X (2023)
+
+## Work
+
+- Founder and team lead, CupCoding, since 2023
+- Project manager and web developer, Dash Marketing, since 2022
+- Team lead and project manager, Master Move, since 2026
+
+## Volunteering
+
+- Web developer and IT support, developer of the website, active in the community, [Uplifting Syrian Women](https://www.upliftingsyrianwomen.org/), since March 2022
+- Active member, designer and developer of the website, [EU Youth, Peace and Security Network](https://euypsnet.org/), since 2026
+- Award: Most Active Volunteer of the Month, Uplifting Syrian Women, 2024
+
+## Skills
+
+PHP, Laravel, Symfony, JavaScript, TypeScript, React, Vue, WordPress, WooCommerce, MySQL, REST APIs, Stripe, MyFatoorah, DevOps, Server security, Log monitoring.
+
+## Languages
+
+- Arabic (first language)
+- English (B2, EF SET)
+
+## Study goal
+
+A Master's in Computer Science, focused on artificial intelligence and cybersecurity, in Italy, elsewhere in the EU or in the UK. After the degree: build technology in Syria, grow CupCoding, and continue into research or a PhD.
+
+## Questions and answers
+
+### Who is Obada Altarazi?
+
+Obada Altarazi is a software engineer from Damascus, Syria, and the founder of CupCoding. Obada builds web platforms, runs and secures their servers, and is aiming for a Master's in Computer Science focused on artificial intelligence and cybersecurity.
+
+### What did Obada Altarazi study?
+
+Bachelor of Computer and Automation Engineering at Damascus University, 2018 to 2025. The final project was FireGuard, a fire-monitoring backend built with Symfony and MySQL, graded 91/100.
+
+### What does Obada Altarazi want to study next?
+
+A Master's in Computer Science, focused on artificial intelligence and cybersecurity, in Italy, elsewhere in the EU or in the UK. After the degree: build technology in Syria, grow CupCoding, and continue into research or a PhD.
+
+### What is CupCoding?
+
+CupCoding is a software team in Damascus that Obada Altarazi founded in 2023 and leads. It builds marketplaces, learning platforms and online stores.
+
+### What has Obada Altarazi built?
+
+Work includes OffertaFix (a moving marketplace), VeroFund (construction finance with milestone payments), Codeicator (courses and certificate verification), Aroma Care (a bilingual online pharmacy) and several WooCommerce plugins.
+
+### Which volunteer work does Obada Altarazi do?
+
+Obada Altarazi is active in two communities. For Uplifting Syrian Women, Obada developed the website and looks after it and the team’s IT tools. For the EU Youth, Peace and Security Network, Obada designed, developed and maintains the website.
+
+### How can I contact Obada Altarazi?
+
+Email obada.altarazi@gmail.com, or use LinkedIn at https://www.linkedin.com/in/obada-tarazi/.
+
+## Contact
+
+- Email: obada.altarazi@gmail.com
+- LinkedIn: https://www.linkedin.com/in/obada-tarazi/
+- GitHub: https://github.com/obadatarazi
+
+---
+
+# OffertaFix
+
+> A marketplace for moving furniture and goods in the United Arab Emirates.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/offertafix
+
+- Company: CupCoding
+- Year: 2025
+- Where: United Arab Emirates
+- Role of Obada Altarazi: Founder and team lead
+- Client: Dash Marketing
+
+## The need
+
+Getting a price for a move usually means calling one company after another. OffertaFix turns that into a single request: transport companies send their offers, and the customer compares, chooses and pays.
+
+## What was built
+
+- **Customer website:** A step-by-step request (where from and to, rooms, photos, lift, heavy items), city and area search, order history and reviews.
+- **Transport company portal:** A separate application where companies receive requests, send offers and follow their jobs.
+- **Admin dashboard:** Services, areas, requests, offers, orders, companies, notifications, and roles with fine-grained permissions.
+- **Server and payments:** A Laravel API connects request, offer and payment, with card, Apple Pay and Google Pay through MyFatoorah.
+
+We designed the handover so the client’s own staff run the platform day to day without needing a developer.
+
+## Built with
+
+React, TypeScript, Tailwind CSS, Laravel, MyFatoorah.
+
+## Links
+
+- [Visit offertafix.com](https://www.offertafix.com/)
+
+---
+
+# VeroFund
+
+> A marketplace that protects payments between property owners and contractors.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/verofund
+
+- Company: CupCoding
+- Year: 2026
+- Where: United States
+- Role of Obada Altarazi: Founder and team lead
+- Client: Dash Marketing
+
+## The need
+
+Paying a contractor all at once is risky for the owner, and working without guaranteed money is risky for the contractor. VeroFund ties each payment to a stage of the work.
+
+## What was built
+
+- **One portal, two sides:** Owners publish projects and contractors send offers, then both follow milestones, chat and receive notifications.
+- **Guided onboarding:** Contractors get a checklist on first sign-in and a tour of each page, so a complex dashboard is easier to learn.
+- **Admin and mediation:** Users, projects, payments, escrow, disputes and mediators, with permissions and an audit log.
+- **Payment logic:** Fund, deliver, accept, release: a Laravel API drives each stage through Stripe and produces the statement of work as a PDF.
+
+The hardest part was connecting Stripe to the escrow rules: releasing funds, handling disputes and covering every state a payment can be in.
+
+## Built with
+
+React, TypeScript, Laravel, Stripe, Firebase notifications.
+
+## Links
+
+- [Visit verofund.io](https://verofund.io/)
+
+---
+
+# Codeicator
+
+> Courses, diplomas and verifiable electronic certificates for a training institute.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/codeicator
+
+- Company: CupCoding
+- Year: 2025
+- Role of Obada Altarazi: Founder and team lead
+- Client: Codeicator Institute
+
+## The need
+
+A certificate proves little if nobody can check it. The institute needed its programmes online and a way for employers to confirm that a certificate is real.
+
+## What was built
+
+- **Public website:** Programmes, courses, articles and contact pages for the institute.
+- **Certificate check:** Search by code, open a direct link or scan the QR code printed on the certificate.
+- **Admin dashboard:** Statistics, users, roles, courses and certificates, with PDF export in the institute’s design.
+- **Server:** A Symfony API with secure sign-in and permissions behind the dashboard and the check page.
+
+The public check page is what lets a certificate be proven outside the institute.
+
+## Built with
+
+WordPress, Vue 3, Vuetify, Symfony, JWT.
+
+## Links
+
+- [Visit codeicator.com](https://codeicator.com/)
+- [Verify a certificate](https://e-certificate.codeicator.com/)
+
+---
+
+# Aroma Care
+
+> A digital pharmacy for Kuwait, in Arabic and English.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/aroma-care
+
+- Company: CupCoding
+- Year: 2026
+- Where: Kuwait
+- Role of Obada Altarazi: Founder and team lead
+
+## The need
+
+The client had a large list of wanted features. We scoped a first version that could launch, then planned the rest around what real users asked for.
+
+## What was built
+
+- **Storefront:** Categories and brands, search, cart and checkout, order tracking, prescription upload, wishlist, loyalty points, coupons and care subscriptions.
+- **Admin dashboard:** Products and stock, orders, customers, prescriptions, promotions, delivery zones, reports and staff roles.
+- **Server:** A Laravel API with online payments and customer messages by SMS and WhatsApp.
+- **Error monitoring:** Server failures are grouped, rate-limited and sent to a Telegram bot with an AI explanation of what went wrong.
+
+Each alert arrives with an explanation, so debugging can start straight away.
+
+## Built with
+
+Next.js, React, Laravel, MyFatoorah, Telegram Bot, AI analysis.
+
+## Links
+
+- [Visit aromacarekw.com](https://aromacarekw.com/)
+
+---
+
+# eCash Gateway
+
+> A payment method that lets WooCommerce shops take Syrian eCash.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/ecash-gateway
+
+- Company: CupCoding
+- Where: Syria
+- Role of Obada Altarazi: Developer
+- Status: Test mode
+
+## The need
+
+Online shops in Syria have few ways to take payment. This plugin prepares WooCommerce for eCash in Syrian pounds.
+
+## What was built
+
+- **Checkout:** eCash as a payment method with its own mobile-friendly form.
+- **Order handling:** Status updates through verified webhooks, refunds and detailed logs.
+- **Safe testing:** A simulated payment page with a one-time code, so the whole flow can be tried without real money.
+
+It runs in test mode today. Live payments will be connected when the live eCash interface is available.
+
+## Built with
+
+PHP, WordPress, WooCommerce.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/ecash-gateway)
+
+---
+
+# Alserawan
+
+> The website of a company that trades food and ingredients between markets.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/alserawan
+
+- Company: Dash Marketing
+- Year: 2026
+- Role of Obada Altarazi: Site structure and user journeys
+- Client: Dash Marketing
+
+## The need
+
+Wholesale buyers and retail shoppers want different things. The question was how to give each a clear path without confusing the other.
+
+## What was built
+
+- **Two journeys:** A business-to-business trading area and a retail area, separated from the first screen.
+- **Pages:** Home, about, divisions, catalogue, product pages, checkout, buyer and supplier dashboards, and contact.
+- **Presence:** Interactive maps showing the markets the company works in, with motion that guides the eye.
+
+A strong site is not the one with the most pages but the one where each visitor finds their way in the fewest clicks.
+
+## Built with
+
+React, TypeScript, Tailwind CSS, Framer Motion, GSAP, Leaflet.
+
+## Links
+
+- [Visit alserawan.co](https://alserawan.co/)
+
+---
+
+# Blue Stone Energy
+
+> Strategic advisory and project development for oil, gas and infrastructure.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/bluestone
+
+- Company: Dash Marketing
+- Year: 2026
+- Role of Obada Altarazi: Developer of the full site
+- Client: Dash Marketing
+
+## The need
+
+An energy company has to read as serious from the first line, in two languages and for several countries.
+
+## What was built
+
+- **Pages:** Home, about, services, industries, why Blue Stone, news and contact.
+- **Arabic and English:** Both languages share the same structure, with a full right-to-left layout.
+- **Locations:** Offices presented for the United States, Saudi Arabia, Korea and Syria, with a working contact form.
+
+A second language is not pasted-on translation: it needs the same map and the same route to getting in touch.
+
+## Built with
+
+React, Vite, Tailwind CSS, Framer Motion.
+
+## Links
+
+- [Visit bluestoneenergy.energy](https://bluestoneenergy.energy/)
+
+---
+
+# AGT
+
+> Advanced German Technology: cyber security, digital forensics and critical infrastructure.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/agt
+
+- Company: Dash Marketing
+- Year: 2026
+- Role of Obada Altarazi: Team lead and project manager
+- Client: Dash Marketing
+
+## The need
+
+In security, visitors judge how serious a company is by its structure before they read a word.
+
+## What was built
+
+- **Identity:** A dark, technical design with teal accents, suited to the sector.
+- **Structure:** Cyber security, forensics, infrastructure, data centres, an academy, a blog and contact, with clear next steps on the first screen.
+- **Easy editing:** A custom WordPress theme with its own widgets so the content can be changed without code.
+
+Clear order and a strong identity matter more here than long paragraphs.
+
+## Built with
+
+WordPress, Elementor widgets, HTML and CSS.
+
+---
+
+# Almansico
+
+> Import and export, cold storage, and supply for hotels and restaurants.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/almansico
+
+- Company: Dash Marketing
+- Year: 2026
+- Role of Obada Altarazi: Team lead and project manager
+- Client: Dash Marketing
+
+## The need
+
+The first screen has to say what the company does, where it reaches and how to contact it.
+
+## What was built
+
+- **Pages:** About, services, partners, facilities, global presence, careers and contact.
+- **Proof:** Key figures and achievements shown prominently.
+- **Careers:** Job listings with an application form.
+
+I was responsible for the structure of the whole site.
+
+## Built with
+
+React, Vite, Tailwind CSS, Leaflet.
+
+---
+
+# Syria Oil
+
+> A public portal for news about Syria’s oil and gas sector.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/syria-oil
+
+- Company: Dash Marketing
+- Year: 2026
+- Role of Obada Altarazi: Lead developer
+- Client: Dash Marketing
+
+## The need
+
+A busy news site needs a front page and categories that keep a lot of content findable.
+
+## What was built
+
+- **Custom theme:** The theme architecture for the portal.
+- **Custom widgets:** A separate plugin of widgets for the home page and content sections.
+- **Modernisation:** A redesigned home page and a reorganised set of categories.
+
+Theme and widgets are separate, so the look can change without losing features.
+
+## Built with
+
+WordPress, PHP.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/syria-oil-wordpress)
+
+---
+
+# Anas Chbib
+
+> A personal portfolio for the founder of Advanced German Technology.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/anas-chbib
+
+- Company: Dash Marketing
+- Role of Obada Altarazi: Developer
+- Client: Dash Marketing
+
+## The need
+
+A founder’s story spans decades and several ventures; it needs to read as one line.
+
+## What was built
+
+- **Story:** An opening statement, a timeline of the journey, projects and contact.
+- **Motion:** An animated loading screen, a background that follows the mouse and gentle scroll effects.
+- **Responsive:** A gold-on-dark design that works on any screen.
+
+The timeline carries the story, so the visitor never has to hunt for the order of events.
+
+## Built with
+
+React, TypeScript, Tailwind CSS, Framer Motion.
+
+---
+
+# WooBolSync
+
+> A plugin that connects a WooCommerce shop to the Dutch marketplace bol.com.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/woobolsync
+
+- Company: Master Move
+- Year: 2026
+- Where: Netherlands
+- Role of Obada Altarazi: Developer and team lead
+- Client: Through Master Move
+
+## The need
+
+Selling in a shop and on a marketplace means copying products, stock and orders by hand. If someone still copies tracking numbers, the integration is only half done.
+
+## What was built
+
+- **Products:** Sends offers to bol.com and updates stock and price, skipping anything that has not changed.
+- **Orders:** Imports bol.com orders and reconciles shipments, cancellations and returns.
+- **Control:** Schedules, field and category mapping, signed webhooks and searchable logs in the WordPress admin.
+
+Comparing a fingerprint of each product avoids needless updates and keeps within the marketplace’s limits.
+
+## Built with
+
+PHP, WordPress, WooCommerce, bol.com API.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/woobol)
+
+---
+
+# Master Move
+
+> The website of a Syrian business development and technical project marketing company.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/master-move
+
+- Company: Master Move
+- Year: 2026
+- Role of Obada Altarazi: Team lead and project manager
+
+## The need
+
+The company bridges technology and business, and its site had to make that clear and sell fixed packages.
+
+## What was built
+
+- **Identity:** The crowned knight, on a dark design with orange accents.
+- **Structure:** Home, about, services, packages, portfolio and contact, planned from wireframes to the final look.
+- **Checkout:** Fixed packages paid through Stripe, in Arabic and English.
+
+All custom work lives in our own theme and plugin, so updating WordPress tools does not overwrite it.
+
+## Built with
+
+WordPress, Elementor, WooCommerce, Stripe.
+
+---
+
+# Ihyaa
+
+> A website for Ihyaa Engineering Consultancy, Arabic first.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/ihyaa
+
+- Company: Master Move
+- Year: 2026
+- Role of Obada Altarazi: Team lead and project manager
+- Client: Through Master Move
+
+## The need
+
+The team had to be able to update services and projects themselves, without calling a developer each time.
+
+## What was built
+
+- **Theme:** A right-to-left theme with English support, built for Elementor.
+- **Widgets:** A companion plugin with sections for hero, services, portfolio, team, questions and more.
+- **Editing:** A project content type, a dedicated editor role and a one-click setup of demo pages.
+
+I was responsible for the page structure and the path an editor follows in the admin.
+
+## Built with
+
+WordPress, PHP, Elementor, Tailwind CSS.
+
+## Links
+
+- [Visit ihyaa-group.com](https://ihyaa-group.com/)
+
+---
+
+# Al-Ghuwaizi Tuna
+
+> The exclusive agent of a premium Yemeni tuna in the United Arab Emirates.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/al-ghuwaizi-tuna
+
+- Company: Master Move
+- Year: 2026
+- Where: United Arab Emirates
+- Role of Obada Altarazi: Team lead and project manager
+- Client: Through Master Move
+
+## The need
+
+The site had to tell the brand’s story and lead wholesalers to ask for an order.
+
+## What was built
+
+- **Sections:** Opening, story, figures, products, where to buy and contact.
+- **Two languages:** Arabic and English, remembered for the next visit.
+- **Wholesale:** An inquiry form for business partners.
+
+Food buyers do not read much: they look for trust, origin and how to order.
+
+## Built with
+
+React, CSS, Arabic and English.
+
+## Links
+
+- [Visit tunagwaizi-uae.com](https://tunagwaizi-uae.com/)
+
+---
+
+# Sendcloud Checkout
+
+> A plugin that shows real-time Sendcloud shipping options while the customer pays.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/sendcloud-checkout
+
+- Company: Master Move
+- Role of Obada Altarazi: Developer
+- Client: Through Master Move
+
+## The need
+
+Shoppers want to see real delivery choices and prices before paying.
+
+## What was built
+
+- **Live options:** Rates from Sendcloud with carrier filtering and a simplified checkout mode.
+- **Shop rules:** Free-shipping threshold, store pickup and several store profiles.
+- **Tools:** A webhook endpoint and test tools in the admin.
+
+Merchants control what appears while the customer’s checkout stays simple.
+
+## Built with
+
+PHP, WooCommerce, Sendcloud API.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/sendcloud-dynamic-checkout)
+
+---
+
+# Review Importer
+
+> A WooCommerce tool that imports and exports product reviews from spreadsheets.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/review-importer
+
+- Company: Master Move
+- Role of Obada Altarazi: Developer
+- Client: Through Master Move
+
+## The need
+
+Moving a shop’s reviews one by one is slow and easily breaks Arabic text.
+
+## What was built
+
+- **Import:** CSV and Excel files matched to products by ID or SKU, with images.
+- **Quality:** Full Arabic support and automatic detection of duplicates.
+- **Export:** A backup of all reviews, and single reviews added from the dashboard.
+
+Careful handling of text encoding keeps Arabic reviews intact.
+
+## Built with
+
+PHP, WooCommerce.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/wc-review-importer)
+
+---
+
+# EU YPS Network
+
+> The website of the EU Youth, Peace and Security Network, in English and Arabic.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/eu-yps-network
+
+- Organisation: EU Youth, Peace and Security Network
+- Since: 2026
+- Role of Obada Altarazi: Designer and developer, active member
+
+## The need
+
+A network of young people working on peace and security needs one place that explains its work and lets others join, in English and in Arabic.
+
+## What was built
+
+- **Two languages:** The whole site in English and Arabic.
+- **The network’s work:** Pages for the five pillars, the regions, the team, activities and resources.
+- **Joining:** A page where new members can ask to join.
+- **Comfort and 3D:** Settings for text size and contrast, and a 3D globe on the home page.
+
+I designed and developed the site as a volunteer, covered its domain and hosting, and keep it running.
+
+## Built with
+
+React, TypeScript, TanStack Router, Tailwind CSS, Three.js.
+
+## Links
+
+- [Visit euypsnet.org](https://euypsnet.org/)
+
+---
+
+# Uplifting Syrian Women
+
+> The website of a non-profit, educational initiative that offers free services to Syrian women.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/uplifting-syrian-women
+
+- Organisation: Uplifting Syrian Women
+- Since: March 2022
+- Role of Obada Altarazi: Web developer and IT support, volunteer
+
+## The need
+
+The initiative needs to present its free courses, workshops and discussions to women across Syria, in Arabic and in English.
+
+## What was built
+
+- **The website:** Pages for the initiative, its goals, its services and its team.
+- **Two languages:** English and Arabic.
+- **Blog:** A place for articles, including mine about sharing web skills with young people.
+- **IT support:** Help for the team with the website and their everyday IT tools.
+
+I was named Most Active Volunteer of the Month in 2024.
+
+## Built with
+
+WordPress, Elementor.
+
+## Links
+
+- [Visit upliftingsyrianwomen.org](https://www.upliftingsyrianwomen.org/)

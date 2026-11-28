@@ -1,0 +1,3 @@
+# A test link for now: please do not list it in search results.
+User-agent: *
+Disallow: /

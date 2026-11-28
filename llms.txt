@@ -1,0 +1,41 @@
+# Obada Altarazi
+
+> Obada Altarazi is a software engineer from Damascus, Syria, and the founder of CupCoding. Obada builds web platforms, runs and secures their servers, and is aiming for a Master's in Computer Science focused on artificial intelligence and cybersecurity.
+
+Also written: Obada Al Tarazi, Obada Tarazi, عبادة الطرزي. Contact: obada.altarazi@gmail.com.
+
+## About
+
+- [About Obada Altarazi](https://obadatarazi.github.io/about.md): education, work, volunteering, skills, languages and study goal
+- [Everything in one file](https://obadatarazi.github.io/llms-full.txt): the profile and every project
+
+## CupCoding projects
+
+- [OffertaFix](https://obadatarazi.github.io/projects/offertafix.md): A moving marketplace: one request, several offers, one online payment.
+- [VeroFund](https://obadatarazi.github.io/projects/verofund.md): Construction finance where money is released milestone by milestone.
+- [Codeicator](https://obadatarazi.github.io/projects/codeicator.md): A learning platform where anyone can check a certificate.
+- [Aroma Care](https://obadatarazi.github.io/projects/aroma-care.md): A bilingual online pharmacy with AI-explained error alerts.
+- [eCash Gateway](https://obadatarazi.github.io/projects/ecash-gateway.md): A WooCommerce payment plugin for Syrian eCash.
+
+## Dash Marketing projects
+
+- [Alserawan](https://obadatarazi.github.io/projects/alserawan.md): Global food trading with separate wholesale and retail paths.
+- [Blue Stone Energy](https://obadatarazi.github.io/projects/bluestone.md): A bilingual site for an energy consultancy.
+- [AGT](https://obadatarazi.github.io/projects/agt.md): A site for a German security technology company.
+- [Almansico](https://obadatarazi.github.io/projects/almansico.md): A supply chain and trading company, end to end.
+- [Syria Oil](https://obadatarazi.github.io/projects/syria-oil.md): A news portal for the oil and gas sector.
+- [Anas Chbib](https://obadatarazi.github.io/projects/anas-chbib.md): A founder’s portfolio told as a journey.
+
+## Master Move projects
+
+- [WooBolSync](https://obadatarazi.github.io/projects/woobolsync.md): Keeps a WooCommerce shop and bol.com in step.
+- [Master Move](https://obadatarazi.github.io/projects/master-move.md): The company’s own bilingual site with checkout.
+- [Ihyaa](https://obadatarazi.github.io/projects/ihyaa.md): An engineering consultancy on a custom WordPress theme.
+- [Al-Ghuwaizi Tuna](https://obadatarazi.github.io/projects/al-ghuwaizi-tuna.md): A bilingual site for a tuna brand in the UAE.
+- [Sendcloud Checkout](https://obadatarazi.github.io/projects/sendcloud-checkout.md): Live shipping rates inside the WooCommerce checkout.
+- [Review Importer](https://obadatarazi.github.io/projects/review-importer.md): Bulk import of product reviews, Arabic included.
+
+## Community projects
+
+- [EU YPS Network](https://obadatarazi.github.io/projects/eu-yps-network.md): The bilingual website of a youth, peace and security network, built as a volunteer.
+- [Uplifting Syrian Women](https://obadatarazi.github.io/projects/uplifting-syrian-women.md): The website of a non-profit initiative that supports Syrian women.
