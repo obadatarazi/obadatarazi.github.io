@@ -16,6 +16,9 @@ Also written: Obada Al Tarazi, Obada Tarazi, عبادة الطرزي. Contact: o
 - [Codeicator](https://obadatarazi.github.io/projects/codeicator.md): A learning platform where anyone can check a certificate.
 - [Aroma Care](https://obadatarazi.github.io/projects/aroma-care.md): A bilingual online pharmacy with AI-explained error alerts.
 - [eCash Gateway](https://obadatarazi.github.io/projects/ecash-gateway.md): A WooCommerce payment plugin for Syrian eCash.
+- [From Zero to Hero: Rust and Laravel for Rust](https://obadatarazi.github.io/projects/zero-to-hero-book.md): A bilingual book from Rust basics to a working Laravel-style API.
+- [Interactive Rust Lesson](https://obadatarazi.github.io/projects/rust-lesson-app.md): Learn Rust by changing the code and running it, in Arabic.
+- [Laravel for Rust Starter](https://obadatarazi.github.io/projects/laravel-rust-starter.md): A starter for Laravel for Rust with auth, permissions and generated API docs.
 
 ## Dash Marketing projects
 

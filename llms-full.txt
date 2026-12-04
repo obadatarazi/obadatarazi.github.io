@@ -248,6 +248,108 @@ PHP, WordPress, WooCommerce.
 
 ---
 
+# From Zero to Hero: Rust and Laravel for Rust
+
+> An English and Arabic book with 19 chapters, appendices and a project workflow guide.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/zero-to-hero-book
+
+- Company: CupCoding
+- Year: 2026
+- Languages: English and Arabic
+- Role of Obada Altarazi: Author
+
+## The need
+
+Learners who want Rust and a real backend need one path from the first line of code to a working API. This book gives that path in English and Arabic.
+
+## What was built
+
+- **Rust, chapters 1 to 10:** Variables, ownership, traits, collections, concurrency and async, with runnable examples.
+- **Laravel for Rust, chapters 11 to 19:** Routing, validation, models, auth, queues, testing and production.
+- **Checked examples:** Every Rust example in the book is checked automatically on each build.
+- **Appendices:** A cheat sheet, a glossary, answers and a step-by-step guide to the project.
+
+The examples in the book are checked on every build, so the code a reader copies is the code that was tested.
+
+## Built with
+
+Rust, Laravel for Rust, HTML, Markdown build.
+
+## Links
+
+- [See the project](https://github.com/obadatarazi/laravel-rust-base)
+
+---
+
+# Interactive Rust Lesson
+
+> A bilingual lesson with live examples, quizzes, a glossary and progress saved on the device.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/rust-lesson-app
+
+- Company: CupCoding
+- Year: 2026
+- Language: Arabic with English terms
+- Role of Obada Altarazi: Author and developer
+
+## The need
+
+Reading about Rust is not enough. Learners need to change the code and see what happens.
+
+## What was built
+
+- **Live examples:** Change a value, run the example and see the result straight away.
+- **Checkpoints:** A short check at the end of each chapter, and a checklist that remembers progress on the device.
+- **Glossary:** The key Rust terms in Arabic, with the English word beside them.
+- **Install as an app:** It can be installed from the browser and opened in its own window.
+
+Each chapter ends with practice, not only reading, so the lesson is about doing.
+
+## Built with
+
+HTML, CSS, JavaScript, Rust.
+
+## Links
+
+- [See the project](https://github.com/obadatarazi/laravel-rust-base)
+
+---
+
+# Laravel for Rust Starter
+
+> A starter project with sign-in, roles and permissions, generated OpenAPI docs and one check script.
+
+A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/laravel-rust-starter
+
+- Company: CupCoding
+- Year: 2026
+- Role of Obada Altarazi: Author
+- Source: GitHub
+
+## The need
+
+Every new Laravel-style API in Rust starts with the same work: sign-in, validation, permissions and documentation. This starter sets those up once.
+
+## What was built
+
+- **Sign-in:** Bearer access tokens, refresh tokens, two-factor login with recovery codes, and password reset.
+- **Permissions:** Roles, and a permission check on every admin action.
+- **API docs:** OpenAPI documentation generated from the code, never written by hand.
+- **Quality gate:** One script runs formatting, linting, tests and the docs check.
+
+It is a starting point, not a finished product: sign-in has not been audited for production use.
+
+## Built with
+
+Rust, Laravel for Rust, OpenAPI, Inertia, React, TypeScript.
+
+## Links
+
+- [See the code](https://github.com/obadatarazi/laravel-rust-base)
+
+---
+
 # Alserawan
 
 > The website of a company that trades food and ingredients between markets.
