@@ -11,6 +11,7 @@ Also written: Obada Al Tarazi, Obada Tarazi, عبادة الطرزي. Contact: o
 
 ## CupCoding projects
 
+- [CupCoding CMS](https://obadatarazi.github.io/projects/cupcoding-cms.md): Our own website system: Arabic and English, no database, one-click updates.
 - [OffertaFix](https://obadatarazi.github.io/projects/offertafix.md): A moving marketplace: one request, several offers, one online payment.
 - [VeroFund](https://obadatarazi.github.io/projects/verofund.md): Construction finance where money is released milestone by milestone.
 - [Codeicator](https://obadatarazi.github.io/projects/codeicator.md): A learning platform where anyone can check a certificate.
