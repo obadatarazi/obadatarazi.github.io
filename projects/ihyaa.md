@@ -2,11 +2,11 @@
 
 > A website for Ihyaa Engineering Consultancy, Arabic first.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/ihyaa
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/ihyaa
 
 - Company: Master Move
 - Year: 2026
-- Role of Obada Altarazi: Team lead and project manager
+- Role of Obada Altarazi: Project manager and developer
 - Client: Through Master Move
 
 ## The need

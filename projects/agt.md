@@ -2,7 +2,7 @@
 
 > Advanced German Technology: cyber security, digital forensics and critical infrastructure.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/agt
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/agt
 
 - Company: Dash Marketing
 - Year: 2026

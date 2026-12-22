@@ -1,13 +1,13 @@
 # Aroma Care
 
-> A digital pharmacy for Kuwait, in Arabic and English.
+> An online store for wellness, beauty and medical care in Kuwait, in Arabic and English.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/aroma-care
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/aroma-care
 
 - Company: CupCoding
 - Year: 2026
 - Where: Kuwait
-- Role of Obada Altarazi: Founder and team lead
+- Role of Obada Altarazi: Team lead
 
 ## The need
 

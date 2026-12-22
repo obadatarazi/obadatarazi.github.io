@@ -2,7 +2,7 @@
 
 > The website of the EU Youth, Peace and Security Network, in English and Arabic.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/eu-yps-network
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/eu-yps-network
 
 - Organisation: EU Youth, Peace and Security Network
 - Since: 2026

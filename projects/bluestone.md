@@ -2,7 +2,7 @@
 
 > Strategic advisory and project development for oil, gas and infrastructure.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/bluestone
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/bluestone
 
 - Company: Dash Marketing
 - Year: 2026

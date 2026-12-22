@@ -2,7 +2,7 @@
 
 > A WooCommerce tool that imports and exports product reviews from spreadsheets.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/review-importer
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/review-importer
 
 - Company: Master Move
 - Role of Obada Altarazi: Developer

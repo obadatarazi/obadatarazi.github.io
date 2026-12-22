@@ -2,11 +2,11 @@
 
 > Courses, diplomas and verifiable electronic certificates for a training institute.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/codeicator
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/codeicator
 
 - Company: CupCoding
 - Year: 2025
-- Role of Obada Altarazi: Founder and team lead
+- Role of Obada Altarazi: Team lead
 - Client: Codeicator Institute
 
 ## The need

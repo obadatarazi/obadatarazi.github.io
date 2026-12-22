@@ -2,7 +2,7 @@
 
 > A personal portfolio for the founder of Advanced German Technology.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/anas-chbib
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/anas-chbib
 
 - Company: Dash Marketing
 - Role of Obada Altarazi: Developer

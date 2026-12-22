@@ -2,7 +2,7 @@
 
 > A plugin that shows real-time Sendcloud shipping options while the customer pays.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/sendcloud-checkout
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/sendcloud-checkout
 
 - Company: Master Move
 - Role of Obada Altarazi: Developer

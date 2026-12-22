@@ -2,7 +2,7 @@
 
 > A payment method that lets WooCommerce shops take Syrian eCash.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/ecash-gateway
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/ecash-gateway
 
 - Company: CupCoding
 - Where: Syria

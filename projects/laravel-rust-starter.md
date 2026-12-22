@@ -2,7 +2,7 @@
 
 > A starter project with sign-in, roles and permissions, generated OpenAPI docs and one check script.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/laravel-rust-starter
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/laravel-rust-starter
 
 - Company: CupCoding
 - Year: 2026

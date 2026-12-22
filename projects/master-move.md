@@ -2,11 +2,11 @@
 
 > The website of a Syrian business development and technical project marketing company.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/master-move
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/master-move
 
 - Company: Master Move
 - Year: 2026
-- Role of Obada Altarazi: Team lead and project manager
+- Role of Obada Altarazi: Project manager and developer
 
 ## The need
 

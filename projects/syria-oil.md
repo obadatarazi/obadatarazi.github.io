@@ -2,7 +2,7 @@
 
 > A public portal for news about Syria’s oil and gas sector.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/syria-oil
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/syria-oil
 
 - Company: Dash Marketing
 - Year: 2026

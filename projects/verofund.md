@@ -2,12 +2,12 @@
 
 > A marketplace that protects payments between property owners and contractors.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/verofund
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/verofund
 
 - Company: CupCoding
 - Year: 2026
 - Where: United States
-- Role of Obada Altarazi: Founder and team lead
+- Role of Obada Altarazi: Team lead
 - Client: Dash Marketing
 
 ## The need

@@ -2,7 +2,7 @@
 
 > CupCoding’s system for building and running bilingual websites on ordinary shared hosting.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/cupcoding-cms
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/cupcoding-cms
 
 - Company: CupCoding
 - Year: 2026

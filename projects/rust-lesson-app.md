@@ -2,7 +2,7 @@
 
 > A bilingual lesson with live examples, quizzes, a glossary and progress saved on the device.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/rust-lesson-app
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/rust-lesson-app
 
 - Company: CupCoding
 - Year: 2026

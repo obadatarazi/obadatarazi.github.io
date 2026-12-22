@@ -2,7 +2,7 @@
 
 > An English and Arabic book with 19 chapters, appendices and a project workflow guide.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/zero-to-hero-book
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/zero-to-hero-book
 
 - Company: CupCoding
 - Year: 2026

@@ -2,7 +2,7 @@
 
 > The website of a non-profit, educational initiative that offers free services to Syrian women.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/uplifting-syrian-women
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/uplifting-syrian-women
 
 - Organisation: Uplifting Syrian Women
 - Since: March 2022

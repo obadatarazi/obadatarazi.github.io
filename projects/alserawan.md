@@ -2,7 +2,7 @@
 
 > The website of a company that trades food and ingredients between markets.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/alserawan
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/alserawan
 
 - Company: Dash Marketing
 - Year: 2026

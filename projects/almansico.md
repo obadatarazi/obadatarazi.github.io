@@ -2,7 +2,7 @@
 
 > Import and export, cold storage, and supply for hotels and restaurants.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/almansico
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/almansico
 
 - Company: Dash Marketing
 - Year: 2026

@@ -2,12 +2,12 @@
 
 > A plugin that connects a WooCommerce shop to the Dutch marketplace bol.com.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/woobolsync
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/woobolsync
 
 - Company: Master Move
 - Year: 2026
 - Where: Netherlands
-- Role of Obada Altarazi: Developer and team lead
+- Role of Obada Altarazi: Project manager and developer
 - Client: Through Master Move
 
 ## The need

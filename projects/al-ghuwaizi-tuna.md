@@ -2,12 +2,12 @@
 
 > The exclusive agent of a premium Yemeni tuna in the United Arab Emirates.
 
-A project by Obada Altarazi. Page: https://obadatarazi.github.io/projects/al-ghuwaizi-tuna
+From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/al-ghuwaizi-tuna
 
 - Company: Master Move
 - Year: 2026
 - Where: United Arab Emirates
-- Role of Obada Altarazi: Team lead and project manager
+- Role of Obada Altarazi: Project manager and developer
 - Client: Through Master Move
 
 ## The need
