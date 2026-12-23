@@ -1,12 +1,12 @@
 # OffertaFix
 
-> A marketplace for moving furniture and goods in the United Arab Emirates.
+> A marketplace for moving furniture and goods in Dubai, United Arab Emirates.
 
 From the portfolio of Obada Altarazi. Page: https://obadatarazi.github.io/projects/offertafix
 
 - Company: CupCoding
 - Year: 2025
-- Where: United Arab Emirates
+- Where: Dubai, United Arab Emirates
 - Role of Obada Altarazi: Product owner and team lead
 - Client: Dash Marketing
 
